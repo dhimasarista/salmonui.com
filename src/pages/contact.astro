@@ -1,0 +1,60 @@
+---
+import ThemeLayout from "../layouts/ThemeLayout.astro";
+---
+<ThemeLayout title="SALMONUI - Contact Us">
+  <main class="flex-1 px-6 md:px-12 lg:px-24 pt-32 pb-20 font-inter max-w-6xl mx-auto w-full">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      
+      <div>
+        <h1 class="font-fustat font-bold text-[40px] md:text-[50px] leading-[1.1] tracking-[-1.5px] text-slate-900 mb-6">
+          Ready to build your<br/><span class="text-[#F06224]">next big idea?</span>
+        </h1>
+        <p class="text-[18px] text-slate-600 leading-relaxed mb-10">
+          Whether you need a full-scale enterprise system, a mobile application, or blockchain integration, our team of experts is ready to help you succeed.
+        </p>
+
+        <div class="flex flex-col gap-8">
+          <div class="flex items-start gap-4">
+            <div class="bg-[#F06224]/10 p-3 rounded-xl text-[#F06224]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Email</h4>
+              <p class="text-slate-600 mt-1">salmonationui@gmail.com</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="bg-[#F06224]/10 p-3 rounded-xl text-[#F06224]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-lg">Head Office</h4>
+              <p class="text-slate-600 mt-1">Komplek Imperium Superblok<br/>Blok B Nomor 19 & 20<br/>Batam, Indonesia</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white/80 backdrop-blur-md border border-slate-200 p-8 rounded-[24px] shadow-sm">
+        <form class="flex flex-col gap-5">
+          <div class="flex flex-col gap-2">
+            <label class="text-sm font-semibold text-slate-700">Full Name</label>
+            <input type="text" placeholder="John Doe" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="text-sm font-semibold text-slate-700">Email Address</label>
+            <input type="email" placeholder="john@company.com" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
+          </div>
+          <div class="flex flex-col gap-2">
+            <label class="text-sm font-semibold text-slate-700">Message</label>
+            <textarea rows="4" placeholder="How can we help you?" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white resize-none"></textarea>
+          </div>
+          <button type="button" class="mt-2 bg-[#F06224] text-white font-semibold py-4 rounded-xl hover:bg-[#d8551c] transition-colors">
+            Send Message
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+</ThemeLayout>
