@@ -10,7 +10,7 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
           Ready to build your<br/><span class="text-[#F06224]">next big idea?</span>
         </h1>
         <p class="text-[18px] text-slate-600 leading-relaxed mb-10">
-          Whether you need a full-scale enterprise system, a mobile application, or blockchain integration, our team of experts is ready to help you succeed.
+          Whether you need a Layer-1 or EVM network, smart contracts, wallets, or a full Web3 product, our blockchain team is ready to help you build it.
         </p>
 
         <div class="flex flex-col gap-8">
@@ -20,7 +20,7 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
             </div>
             <div>
               <h4 class="font-bold text-slate-900 text-lg">Email</h4>
-              <p class="text-slate-600 mt-1">salmonationui@gmail.com</p>
+              <a href="mailto:team@salmonui.com" class="text-slate-600 mt-1 hover:text-[#F06224] transition-colors">team@salmonui.com</a>
             </div>
           </div>
           <div class="flex items-start gap-4">
@@ -36,20 +36,20 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
       </div>
 
       <div class="bg-white/80 backdrop-blur-md border border-slate-200 p-8 rounded-[24px] shadow-sm">
-        <form class="flex flex-col gap-5">
+        <form id="contact-form" class="flex flex-col gap-5">
           <div class="flex flex-col gap-2">
             <label class="text-sm font-semibold text-slate-700">Full Name</label>
-            <input type="text" placeholder="John Doe" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
+            <input name="name" required type="text" placeholder="John Doe" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
           </div>
           <div class="flex flex-col gap-2">
             <label class="text-sm font-semibold text-slate-700">Email Address</label>
-            <input type="email" placeholder="john@company.com" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
+            <input name="email" required type="email" placeholder="john@company.com" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white" />
           </div>
           <div class="flex flex-col gap-2">
             <label class="text-sm font-semibold text-slate-700">Message</label>
-            <textarea rows="4" placeholder="How can we help you?" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white resize-none"></textarea>
+            <textarea name="message" required rows="4" placeholder="How can we help you?" class="px-4 py-3 rounded-xl border border-slate-200 focus:outline-none focus:ring-2 focus:ring-[#F06224]/50 focus:border-[#F06224] transition-all bg-white resize-none"></textarea>
           </div>
-          <button type="button" class="mt-2 bg-[#F06224] text-white font-semibold py-4 rounded-xl hover:bg-[#d8551c] transition-colors">
+          <button type="submit" class="mt-2 bg-[#F06224] text-white font-semibold py-4 rounded-xl hover:bg-[#d8551c] transition-colors">
             Send Message
           </button>
         </form>
@@ -58,3 +58,15 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
     </div>
   </main>
 </ThemeLayout>
+
+<script>
+  // Static site (no backend): open the visitor's mail client addressed to team@salmonui.com.
+  const form = document.getElementById("contact-form") as HTMLFormElement | null;
+  form?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const d = new FormData(form);
+    const subject = `Project inquiry from ${d.get("name")}`;
+    const body = `${d.get("message")}\n\n— ${d.get("name")} <${d.get("email")}>`;
+    window.location.href = `mailto:team@salmonui.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+</script>

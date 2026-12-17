@@ -1,5 +1,6 @@
 ---
 import ThemeLayout from "../layouts/ThemeLayout.astro";
+import PquantaSection from "../components/PquantaSection.astro";
 ---
 <ThemeLayout title="SALMONUI - Work smarter, achieve faster">
   <!-- Hero Section -->
@@ -21,10 +22,10 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
       </h1>
 
       <p class="font-inter text-[18px] tracking-[-1px] text-slate-600 mb-10 max-w-lg leading-relaxed">
-        SALMONUI is a premier software company dedicated to delivering cutting-edge web, mobile, and scalable tech solutions for local and global markets.
+        SALMONUI is a blockchain developer building secure, scalable on-chain infrastructure, smart contracts, and Web3 products for local and global markets.
       </p>
 
-      <button class="bg-[rgba(240,98,36,0.8)] backdrop-blur-[2px] rounded-[16px] text-white font-inter font-semibold text-lg px-8 py-4 flex items-center gap-3 btn-shadow hover:scale-[1.02] hover:bg-[rgba(240,98,36,0.9)] transition-all duration-300">
+      <a href="/contact" class="bg-[rgba(240,98,36,0.8)] backdrop-blur-[2px] rounded-[16px] text-white font-inter font-semibold text-lg px-8 py-4 flex items-center gap-3 btn-shadow hover:scale-[1.02] hover:bg-[rgba(240,98,36,0.9)] transition-all duration-300">
         Start a Project
         <div class="bg-white rounded-full p-1 text-[#F06224]">
           <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
@@ -32,11 +33,11 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
             <path d="m12 5 7 7-7 7"></path>
           </svg>
         </div>
-      </button>
+      </a>
     </div>
 
     <!-- Hero Right (Logo) -->
-    <div class="w-full lg:w-1/2 mt-16 lg:mt-0 relative flex justify-center lg:justify-end z-10 pointer-events-none">
+    <div class="hidden lg:flex w-full lg:w-1/2 relative justify-end z-10 pointer-events-none">
       <div class="relative w-[300px] h-[300px] md:w-[450px] md:h-[450px] flex items-center justify-center">
         <img 
           src="/logo-rounded.png" 
@@ -46,6 +47,8 @@ import ThemeLayout from "../layouts/ThemeLayout.astro";
       </div>
     </div>
   </main>
+
+  <PquantaSection />
 
   <!-- Logo Strip -->
   <div class="pb-12 pt-12 flex flex-col items-center z-20">
